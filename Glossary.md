@@ -1,3 +1,5 @@
+Technical terms as we use them. Keep it alphabetized!
+
 ## neighbourhood 
 
 The scope of an LTN. It fits within a *study area*. A neighbourhood includes edits from the user.
